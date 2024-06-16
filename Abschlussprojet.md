@@ -33,12 +33,18 @@ Die Daten wurden in zwei separaten Dateien gesammelt. Die erste Datei (kunden.cs
 20. Welche Vorschläge würden Sie der Kundenabteilung für die Umfrage im nächsten Jahr machen? Welche zusätzlichen Informationen sollten gesammelt werden? Formulieren Sie zwei Vorschläge.
 
 1 Tipp: 1104.
+
 2 Sie müssen einen Zweistichproben-t-Test durchführen. Beginnen Sie mit der Aufstellung der Null- und Alter- nativhypothese. Verwenden Sie ein Signifikanzniveau (α) von 5%. Nehmen Sie an, dass die Varianzen der beiden Gruppen gleich sind.
+
 3 Berechnen Sie die Korrelation nur für Kunden.
+
 4 Kunden und Besucher zusammen.
+
 5 Verwenden Sie die Bibliothek statsmodel und nicht sklearn. 
+
 6 Sie müssen standardisierten Koeffizienten schätzen.
-7 Sie müssen eine logistische Regression durchführen. 3
+
+7 Sie müssen eine logistische Regression durchführen.
  
 Datensätze und Variablenbeschreibung
 1) kunden.csv
