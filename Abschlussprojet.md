@@ -1,4 +1,5 @@
-Zielsetzung:
+# Zielsetzung:
+
 Sie sind der neu Datenanalyst bei Elektratuto AG, ein vor kurzem gegründeten Autohersteller im Bereich der E-Autos. Das Unternehmen vertreibt bundesweit seine Automodelle und ist in fast allen Bundesländern vertreten. Das Unternehmen ist erst seit ein paar Monaten im Geschäft, hat aber bereits eine ziemlich große Menge an Autos verkauft. Der Vorstand hat großes Inter- esse zu erfahren, warum die Kunden ihre Autos kaufen. Insbesondere möchte der Vorstand die sozioökonomischen Merkmale seiner Kundschaft untersuchen sowie die Faktoren, die zum Kauf eines Autos geführt haben. Zu diesem Zweck hat das Unternehmen eine Umfrage unter seinen Kunden durchgeführt. Die Umfrage wurde unter allen Personen verteilt, die das Auto ausprobiert haben. Allerdings hat sich nicht jede Person, die das Auto getestet hat, auch zum Kauf entschlossen.
 
 Präsentation
